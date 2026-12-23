@@ -75,6 +75,12 @@
           margin-right: 20px;
           margin-bottom: 0;
         }
+
+        .publication img.dreamfar-thumbnail,
+        .publication img.on-policy-thumbnail,
+        .publication img.flow-matching-thumbnail {
+          object-fit: contain;
+        }
       }
 
       .publication-details {
@@ -286,13 +292,13 @@
             <h2>Preprints</h2>
 
             <div class="publication">
-              <img src="images/rl-dt.png" alt="Publication Image" />
+              <img src="images/Zheng-2027-stl-rl.png" alt="Publication Image" />
               <div class="publication-details">
                 <h2 class="publication-title">
-                  Reinforcement Learning for Flow-Matching Policies with Density Transport
+                  Learning Robot Policies from Sparse Success Signals via STL-Guided Stein Variational Policy Gradient
                 </h2>
                 <div class="publication-authors">
-                  Boshu Lei, Kostas Daniilidis, Antonio Loquercio
+                  Hongrui Zheng, Cristian Ioan Vasile, Antonio Loquercio*, Rahul Mangharam*
                 </div>
                 <div class="banner new-banner">New!</div>
                 <div class="publication-venue">
@@ -300,13 +306,37 @@
                 </div>
                 <div class="publication-links">
                   <a
-                    href="https://arxiv.org/abs/2606.08602"
+                    href="https://arxiv.org/abs/2609.31606"
+                    target="_blank"
+                    class="button button-paper"
+                    ><i class="fas fa-file-text"></i> Paper</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="publication">
+              <img src="images/dreamfar-real-time.jpg" class="dreamfar-thumbnail" alt="Publication Image" />
+              <div class="publication-details">
+                <h2 class="publication-title">
+                  DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects
+                </h2>
+                <div class="publication-authors">
+                  Yiming Dou, Botao He, Antonio Loquercio, Andrew Owens, Jitendra Malik, Sumedh Anand Sontakke, Ruoshi Liu
+                </div>
+                <div class="banner new-banner">New!</div>
+                <div class="publication-venue">
+                  <em>Arxiv, 2026</em>
+                </div>
+                <div class="publication-links">
+                  <a
+                    href="https://arxiv.org/abs/2611.22001"
                     target="_blank"
                     class="button button-paper"
                     ><i class="fas fa-file-text"></i> Paper</a
                   >
                   <a
-                    href="https://rpfey.github.io/rldt/"
+                    href="https://www.yimingdou.com/DreamFAR/"
                     target="_blank"
                     class="button button-website"
                     ><i class="fas fa-external-link-alt"></i> Website</a
@@ -324,7 +354,6 @@
                 <div class="publication-authors">
                   Yixun Hu, Zhicheng Zheng, Lihan Zha, Chunwei Xing, Rajdeep Singh, Omar Hossain, Antonio Loquercio, Dhruv Shah
                 </div>
-                <div class="banner new-banner">New!</div>
                 <div class="publication-venue">
                   <em>Arxiv, 2026</em>
                 </div>
@@ -345,7 +374,91 @@
               </div>
             </div>
 
+            <div class="publication">
+              <img src="images/robot-and-human.jpg" alt="Publication Image" />
+              <div class="publication-details">
+                <h2 class="publication-title">
+                  Intelligent Robot Manipulation Requires Self-Directed Learning
+                </h2>
+                <div class="publication-authors">
+                  Li Chen, Chonghao Sima, Kashyap Chitta, Antonio Loquercio, Ping Luo, Yi Ma, Hongyang Li
+                </div>
+                <div class="publication-venue">
+                  <em>TechRxiv, 2026</em>
+                </div>
+                <div class="publication-links">
+                  <a
+                    href="https://doi.org/10.36227/techrxiv.176784220.09352802/v1"
+                    target="_blank"
+                    class="button button-paper"
+                    ><i class="fas fa-file-text"></i> Paper</a
+                  >
+                </div>
+              </div>
+            </div>
+
             <h2>Publications</h2>
+
+            <div class="publication">
+              <img src="images/xing-27-learning-on-policy-learning.png" class="on-policy-thumbnail" alt="Publication Image" />
+              <div class="publication-details">
+                <h2 class="publication-title">
+                  Learning on-Policy Learning to Specialize Robot Policies
+                </h2>
+                <div class="publication-authors">
+                  Chunwei Xing, Daniel Gehrig, Vineet Pasumarti, Orestis Konstantaropoulos, Antonio Loquercio
+                </div>
+                <div class="banner new-banner">New!</div>
+                <div class="publication-venue">
+                  <em>International Conference on Learning Representations (ICLR), 2027</em>
+                </div>
+                <div class="highlighted">Best Paper Award - Sim-to-Real-to-Field Workshop, CoRL 2026</div>
+                <div class="publication-links">
+                  <a
+                    href="https://openreview.net/forum?id=504XPhQiFT"
+                    target="_blank"
+                    class="button button-paper"
+                    ><i class="fas fa-file-text"></i> Paper</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="publication">
+              <img src="images/rl-dt.png" class="flow-matching-thumbnail" alt="Publication Image" />
+              <div class="publication-details">
+                <h2 class="publication-title">
+                  Reinforcement Learning for Flow-Matching Policies with Density Transport
+                </h2>
+                <div class="publication-authors">
+                  Boshu Lei, Kostas Daniilidis, Antonio Loquercio
+                </div>
+                <div class="banner new-banner">New!</div>
+                <div class="publication-venue">
+                  <em>International Conference on Learning Representations (ICLR), 2027</em>
+                </div>
+                <div class="publication-links">
+                  <a
+                    href="https://arxiv.org/abs/2606.08602"
+                    target="_blank"
+                    class="button button-paper"
+                    ><i class="fas fa-file-text"></i> Paper</a
+                  >
+                  <a
+                    href="https://rpfey.github.io/rldt-web/"
+                    target="_blank"
+                    class="button button-website"
+                    ><i class="fas fa-external-link-alt"></i> Website</a
+                  >
+                  <a
+                    href="https://github.com/RPFey/rldt"
+                    target="_blank"
+                    class="button button-code"
+                    ><i class="fas fa-code"></i> Code</a
+                  >
+                </div>
+              </div>
+            </div>
 
             <div class="publication">
               <img src="images/ai-coaching.png" alt="Publication Image" />
@@ -356,7 +469,6 @@
                 <div class="publication-authors">
                   Wei Wang, Enlin Gu, Antonio Loquercio, Haimin Hu, Rahul Mangharam
                 </div>
-                <div class="banner new-banner">New!</div>
                 <div class="publication-venue">
                   <em>Conference on Robot Learning (CoRL), 2026</em>
                 </div>
@@ -1158,7 +1270,7 @@
 
             <div class="publication">
               <img
-                src="http://rpg.ifi.uzh.ch/img/papers/Neurips2020_Milano.png"
+                src="images/milano-2020-primal-dual.png"
                 alt="Publication Image"
               />
               <div class="publication-details">
@@ -1176,7 +1288,7 @@
                 </div>
                 <div class="publication-links">
                   <a
-                    href="http://rpg.ifi.uzh.ch/docs/NeurIPS20_Milano.pdf"
+                    href="https://proceedings.neurips.cc/paper/2020/file/0a656cc19f3f5b41530182a9e03982a4-Paper.pdf"
                     target="_blank"
                     class="button button-paper"
                     ><i class="fas fa-file-text"></i> Paper</a
